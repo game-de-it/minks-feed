@@ -1,0 +1,6 @@
+MINKS/1
+template=letter
+title=MINKSからのお知らせ
+
+GitHubからMINKSのお知らせが届きました。
+ゆっくり、テキストの旅をお楽しみください。

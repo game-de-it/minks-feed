@@ -1,0 +1,2 @@
+MINKS-MENU/1
+MINKSからのお知らせ|article|https://game-de-it.github.io/minks-feed/news.txt
